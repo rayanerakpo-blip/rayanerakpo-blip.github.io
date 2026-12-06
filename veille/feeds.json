@@ -1,0 +1,47 @@
+{
+  "jours": 7,
+  "max_par_theme": 6,
+  "themes": [
+    {
+      "id": "tests",
+      "titre": "Tests automatisés",
+      "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
+      "flux": [
+        {"nom": "Playwright (GitHub releases)", "url": "https://github.com/microsoft/playwright/releases.atom"},
+        {"nom": "Cypress (GitHub releases)", "url": "https://github.com/cypress-io/cypress/releases.atom"},
+        {"nom": "Selenium blog", "url": "https://www.selenium.dev/blog/index.xml"},
+        {"nom": "DEV.to #testing", "url": "https://dev.to/feed/tag/testing"}
+      ],
+      "mots_cles": []
+    },
+    {
+      "id": "dev",
+      "titre": "Spring & React",
+      "pourquoi": "Les frameworks de TensionWatch (Java / React).",
+      "flux": [
+        {"nom": "Spring blog", "url": "https://spring.io/blog.atom"},
+        {"nom": "React blog", "url": "https://react.dev/rss.xml"}
+      ],
+      "mots_cles": ["release", "available", "react", "spring boot", "test"]
+    },
+    {
+      "id": "rgpd",
+      "titre": "RGPD & sécurité",
+      "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
+      "flux": [
+        {"nom": "CNIL", "url": "https://www.cnil.fr/fr/rss.xml"},
+        {"nom": "CERT-FR (ANSSI)", "url": "https://www.cert.ssi.gouv.fr/feed/"}
+      ],
+      "mots_cles": ["rgpd", "santé", "ia", "donnée", "développeur", "cookie", "alerte", "java", "node", "chrome", "spring"]
+    },
+    {
+      "id": "greenit",
+      "titre": "Green IT",
+      "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
+      "flux": [
+        {"nom": "GreenIT.fr", "url": "https://www.greenit.fr/feed/"}
+      ],
+      "mots_cles": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "semaine": "2026-S49",
+  "genere_le": "2026-12-06T17:40+00:00",
+  "mode": "premier recueil (sources des 5 dernières semaines)",
+  "themes": [
+    {"id": "tests", "titre": "Tests automatisés", "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
+     "articles": [
+      {"titre": "Selenium 4.54 Released!", "lien": "https://www.selenium.dev/blog/2026/selenium-4-54-released/", "date": "2026-11-23", "source": "Selenium blog", "resume": "Nouvelle version mineure, une semaine après la 4.53 : le rythme de sortie reste très soutenu.", "avis": "", "confiance": ""},
+      {"titre": "Playwright 1.65 : support de Bun, rapports « échecs seulement », changements cassants", "lien": "https://playwright.dev/docs/release-notes", "date": "2026-11-05", "source": "Playwright (notes de version)", "resume": "Tests exécutables sous Bun, reporter « failures » et option onlyFailures pour HTML/JSON/JUnit, verrou « exclusive » pour un test seul. Cassant : cookies conformes RFC 6265, Node.js 20 plus testé.", "avis": "Le rapport limité aux échecs m'intéresse pour la recette : le rapport complet est trop long à relire. À tester sur notre pipeline avant de mettre à jour, à cause de la fin de Node 20.", "confiance": "élevée (source officielle)"},
+      {"titre": "Cypress 16.0.0 : HTTP/2 par défaut", "lien": "https://www.cypress.io/releases/16-0-0", "date": "2026-09-01", "source": "Cypress releases", "resume": "Tests en HTTP/2 sous Chrome, Chromium et Edge ; passage à Node.js 24 et Electron 41. Cassant : suppression de Cypress.env().", "avis": "", "confiance": ""}
+     ]},
+    {"id": "dev", "titre": "Spring & React", "pourquoi": "Les frameworks de TensionWatch (Java / React).",
+     "articles": [
+      {"titre": "Spring Boot 4.2.0-RC1 available now", "lien": "https://spring.io/blog/2026/10/23/spring-boot-4-2-0-RC1-available-now/", "date": "2026-10-23", "source": "Spring blog", "resume": "Builder Buildpacks basé sur Ubuntu 26.04, le properties-migrator peut faire échouer l'appli sur avertissement, démarrage plus rapide des jars exécutables.", "avis": "", "confiance": ""}
+     ]},
+    {"id": "rgpd", "titre": "RGPD & sécurité", "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
+     "articles": [
+      {"titre": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS", "lien": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil", "date": "2026-11-27", "source": "CNIL", "resume": "Guide commun CNIL / HAS sur l'usage de l'IA dans les soins.", "avis": "Directement lié à mon contexte hospitalier : à lire avant tout usage d'IA sur des données de l'IGR, même anonymisées.", "confiance": "élevée (autorité)"},
+      {"titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?", "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites", "date": "2026-11-24", "source": "CNIL", "resume": "Responsable de traitement ou sous-traitant : la CNIL clarifie les rôles.", "avis": "", "confiance": ""}
+     ]},
+    {"id": "greenit", "titre": "Green IT", "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
+     "articles": [
+      {"titre": "GreenTech Forum 2026 : deux jours pour explorer les enjeux du numérique et de l'IA", "lien": "https://www.linfodurable.fr/entreprises/greentech-forum-2026-deux-jours-pour-explorer-les-enjeux-du-numerique-et-de-lia", "date": "2026-11", "source": "L'info durable", "resume": "Salon sur le numérique responsable, avec un focus sur le coût environnemental de l'IA.", "avis": "", "confiance": ""}
+     ]}
+  ],
+  "erreurs": []
+}
