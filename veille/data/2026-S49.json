@@ -1,27 +1,209 @@
 {
   "semaine": "2026-S49",
-  "genere_le": "2026-12-06T17:40+00:00",
-  "mode": "premier recueil (sources des 5 dernières semaines)",
+  "genere_le": "2026-12-06T17:37+00:00",
+  "mode": "automatique",
   "themes": [
-    {"id": "tests", "titre": "Tests automatisés", "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
-     "articles": [
-      {"titre": "Selenium 4.54 Released!", "lien": "https://www.selenium.dev/blog/2026/selenium-4-54-released/", "date": "2026-11-23", "source": "Selenium blog", "resume": "Nouvelle version mineure, une semaine après la 4.53 : le rythme de sortie reste très soutenu.", "avis": "", "confiance": ""},
-      {"titre": "Playwright 1.65 : support de Bun, rapports « échecs seulement », changements cassants", "lien": "https://playwright.dev/docs/release-notes", "date": "2026-11-05", "source": "Playwright (notes de version)", "resume": "Tests exécutables sous Bun, reporter « failures » et option onlyFailures pour HTML/JSON/JUnit, verrou « exclusive » pour un test seul. Cassant : cookies conformes RFC 6265, Node.js 20 plus testé.", "avis": "Le rapport limité aux échecs m'intéresse pour la recette : le rapport complet est trop long à relire. À tester sur notre pipeline avant de mettre à jour, à cause de la fin de Node 20.", "confiance": "élevée (source officielle)"},
-      {"titre": "Cypress 16.0.0 : HTTP/2 par défaut", "lien": "https://www.cypress.io/releases/16-0-0", "date": "2026-09-01", "source": "Cypress releases", "resume": "Tests en HTTP/2 sous Chrome, Chromium et Edge ; passage à Node.js 24 et Electron 41. Cassant : suppression de Cypress.env().", "avis": "", "confiance": ""}
-     ]},
-    {"id": "dev", "titre": "Spring & React", "pourquoi": "Les frameworks de TensionWatch (Java / React).",
-     "articles": [
-      {"titre": "Spring Boot 4.2.0-RC1 available now", "lien": "https://spring.io/blog/2026/10/23/spring-boot-4-2-0-RC1-available-now/", "date": "2026-10-23", "source": "Spring blog", "resume": "Builder Buildpacks basé sur Ubuntu 26.04, le properties-migrator peut faire échouer l'appli sur avertissement, démarrage plus rapide des jars exécutables.", "avis": "", "confiance": ""}
-     ]},
-    {"id": "rgpd", "titre": "RGPD & sécurité", "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
-     "articles": [
-      {"titre": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS", "lien": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil", "date": "2026-11-27", "source": "CNIL", "resume": "Guide commun CNIL / HAS sur l'usage de l'IA dans les soins.", "avis": "Directement lié à mon contexte hospitalier : à lire avant tout usage d'IA sur des données de l'IGR, même anonymisées.", "confiance": "élevée (autorité)"},
-      {"titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?", "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites", "date": "2026-11-24", "source": "CNIL", "resume": "Responsable de traitement ou sous-traitant : la CNIL clarifie les rôles.", "avis": "", "confiance": ""}
-     ]},
-    {"id": "greenit", "titre": "Green IT", "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
-     "articles": [
-      {"titre": "GreenTech Forum 2026 : deux jours pour explorer les enjeux du numérique et de l'IA", "lien": "https://www.linfodurable.fr/entreprises/greentech-forum-2026-deux-jours-pour-explorer-les-enjeux-du-numerique-et-de-lia", "date": "2026-11", "source": "L'info durable", "resume": "Salon sur le numérique responsable, avec un focus sur le coût environnemental de l'IA.", "avis": "", "confiance": ""}
-     ]}
+    {
+      "id": "tests",
+      "titre": "Tests automatisés",
+      "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
+      "articles": [
+        {
+          "titre": "I built a free in-browser BrowserStack Live alternative (iPhone 18, Galaxy S26, Z Fold 8, Matrix 4x & Console DevTools)",
+          "lien": "https://dev.to/mohammad_ameer_14187c9916/i-built-a-free-in-browser-browserstack-live-alternative-iphone-18-galaxy-s26-z-fold-8-matrix-4x-mek",
+          "date": "2026-12-06",
+          "resume": "I wanted a fast, zero-login tool to test responsive layouts across the newest phones and foldables without spinning up a heavy emulator or paying for a monthly cloud VM. Try it live: https://www.eazystudio.com/device-preview-tool/ What's inside Device…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Why page order is the part of PDF compression nobody tests",
+          "lien": "https://dev.to/wqpwzy/why-page-order-is-the-part-of-pdf-compression-nobody-tests-n7f",
+          "date": "2026-12-06",
+          "resume": "Every guide about compressing PDFs talks about file size. Almost none talk about the thing that actually breaks the workflow: page order. I learned this the hard way while building a small batch PDF tool. Here is what actually goes wrong, and how to check…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "SaaS: reintentos de email sin perder el onboarding",
+          "lien": "https://dev.to/hannahdev56/saas-reintentos-de-email-sin-perder-el-onboarding-2k1g",
+          "date": "2026-12-06",
+          "resume": "En un SaaS, enviar un email parece una operación sencilla hasta que el proveedor responde lento, la cola se reinicia o el usuario pulsa “reenviar” varias veces. En ese momento, un reintento mal diseñado puede crear tres mensajes iguales, mover una cuenta a…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Give every business operation a key that survives retries",
+          "lien": "https://dev.to/alexandre_couret_08c632de/give-every-business-operation-a-key-that-survives-retries-17ge",
+          "date": "2026-12-06",
+          "resume": "AI disclosure: This article and its Python example were generated entirely by OpenAI. The example was run before publication. A refund request times out. The job runner gives its next attempt a fresh ID. Both requests are individually valid, and your…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Google Play Screenshots That Convert: A Data-Driven Design Guide",
+          "lien": "https://dev.to/playconsolestore1/google-play-screenshots-that-convert-a-data-driven-design-guide-fe",
+          "date": "2026-12-06",
+          "resume": "Screenshots are the workhorse of your Play Store listing. Store experiments consistently show that the screenshot gallery drives more install decisions than any other creative asset — visitors scroll screenshots before they read a single word of the…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "My test said Instagram profiles don't load through a proxy. My test was the problem 🧪",
+          "lien": "https://dev.to/timmkal01/my-test-said-instagram-profiles-dont-load-through-a-proxy-my-test-was-the-problem-p7h",
+          "date": "2026-12-06",
+          "resume": "A quick spike gave me a \"no\", I shipped around it, and a buyer's one-row run sent me back to check. Hi! I'm Tim, a self-taught developer. I build small data tools that run as Apify Actors, serverless jobs that people pay for per result. One of them turns…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Selenium 4.54 Released!",
+          "lien": "https://www.selenium.dev/blog/2026/selenium-4-54-released/",
+          "date": "2026-11-23",
+          "source": "Selenium blog",
+          "resume": "Nouvelle version mineure, une semaine après la 4.53 : le rythme de sortie reste très soutenu.",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Playwright 1.65 : support de Bun, rapports « échecs seulement », changements cassants",
+          "lien": "https://playwright.dev/docs/release-notes",
+          "date": "2026-11-05",
+          "source": "Playwright (notes de version)",
+          "resume": "Tests exécutables sous Bun, reporter « failures » et option onlyFailures pour HTML/JSON/JUnit, verrou « exclusive » pour un test seul. Cassant : cookies conformes RFC 6265, Node.js 20 plus testé.",
+          "avis": "Le rapport limité aux échecs m'intéresse pour la recette : le rapport complet est trop long à relire. À tester sur notre pipeline avant de mettre à jour, à cause de la fin de Node 20.",
+          "confiance": "élevée (source officielle)"
+        },
+        {
+          "titre": "Cypress 16.0.0 : HTTP/2 par défaut",
+          "lien": "https://www.cypress.io/releases/16-0-0",
+          "date": "2026-09-01",
+          "source": "Cypress releases",
+          "resume": "Tests en HTTP/2 sous Chrome, Chromium et Edge ; passage à Node.js 24 et Electron 41. Cassant : suppression de Cypress.env().",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "titre": "Spring & React",
+      "pourquoi": "Les frameworks de TensionWatch (Java / React).",
+      "articles": [
+        {
+          "titre": "Spring Boot 4.2.0-RC1 available now",
+          "lien": "https://spring.io/blog/2026/10/23/spring-boot-4-2-0-RC1-available-now/",
+          "date": "2026-10-23",
+          "source": "Spring blog",
+          "resume": "Builder Buildpacks basé sur Ubuntu 26.04, le properties-migrator peut faire échouer l'appli sur avertissement, démarrage plus rapide des jars exécutables.",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "rgpd",
+      "titre": "RGPD & sécurité",
+      "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
+      "articles": [
+        {
+          "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+          "lien": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+          "date": "2026-12-04",
+          "resume": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence…",
+          "source": "CNIL",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des…",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+          "lien": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+          "date": "2026-11-27",
+          "source": "CNIL",
+          "resume": "Guide commun CNIL / HAS sur l'usage de l'IA dans les soins.",
+          "avis": "Directement lié à mon contexte hospitalier : à lire avant tout usage d'IA sur des données de l'IGR, même anonymisées.",
+          "confiance": "élevée (autorité)"
+        },
+        {
+          "titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+          "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+          "date": "2026-11-24",
+          "source": "CNIL",
+          "resume": "Responsable de traitement ou sous-traitant : la CNIL clarifie les rôles.",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "greenit",
+      "titre": "Green IT",
+      "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
+      "articles": [
+        {
+          "titre": "GreenTech Forum 2026 : deux jours pour explorer les enjeux du numérique et de l'IA",
+          "lien": "https://www.linfodurable.fr/entreprises/greentech-forum-2026-deux-jours-pour-explorer-les-enjeux-du-numerique-et-de-lia",
+          "date": "2026-11",
+          "source": "L'info durable",
+          "resume": "Salon sur le numérique responsable, avec un focus sur le coût environnemental de l'IA.",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    }
   ],
-  "erreurs": []
+  "erreurs": [
+    "Selenium blog : HTTP Error 404: Not Found"
+  ]
 }
