@@ -421,7 +421,7 @@ h2, h3, h4 { line-height: 1.25; }
   display: grid;
   grid-template-columns: 1.28fr 0.72fr;
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
 }
 .prose p { margin: 0 0 16px; color: var(--soft); }
 .prose p:last-child { margin-bottom: 0; }
@@ -1022,3 +1022,10 @@ details.case ul.case-list strong { color: var(--soft); }
 .bts-table--grid tr.bts-sep th { background: var(--panel-2); font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--gold); }
 .bts-table--grid tbody th a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .bts-table--grid td:nth-child(2){white-space:nowrap}
+
+
+/* --- Profil : hauteurs équilibrées --- */
+.profile-grid > .prose { display: flex; flex-direction: column; }
+.profile-grid > .prose .hobbies { margin-top: auto; }
+.profile-grid > aside { min-width: 0; }
+.facts dd { overflow-wrap: anywhere; }
