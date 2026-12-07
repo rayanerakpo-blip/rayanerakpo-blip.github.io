@@ -1,0 +1,144 @@
+{
+  "semaine": "2026-S50",
+  "genere_le": "2026-12-07T17:54+00:00",
+  "mode": "automatique",
+  "themes": [
+    {
+      "id": "tests",
+      "titre": "Tests automatisés",
+      "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
+      "articles": [
+        {
+          "titre": "AWS Docker CI: Make Email Fixtures Observable",
+          "lien": "https://dev.to/jasonmills94/aws-docker-ci-make-email-fixtures-observable-18bd",
+          "date": "2026-12-07",
+          "resume": "Email verification tests usually fail in the least helpful way: a CI job says that no message arrived, while the inbox provider says the message was delivered. The pipeline retries, the second attempt finds an old message, and everyone starts debating…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Smoke-test your MCP server in CI: a zero-dependency check of the handshake, tools/list and every read-only tool (81 lines)",
+          "lien": "https://dev.to/atlaszmain/smoke-test-your-mcp-server-in-ci-a-zero-dependency-check-of-the-handshake-toolslist-and-every-3f9m",
+          "date": "2026-12-07",
+          "resume": "Most MCP servers are tested with unit tests on the tool handlers. That misses the bugs that actually break clients: an initialize without a tools capability, a tool that returns content: \"a string\" instead of an array, a handler that throws on the arguments…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "How to tell whether an automated code check is repeatable",
+          "lien": "https://dev.to/gojongo/how-to-tell-whether-an-automated-code-check-is-repeatable-l59",
+          "date": "2026-12-07",
+          "resume": "When an automated code check gives you a different result, you need to know why. Did the code change? The rules? The settings? Or the way the check ran? Here's a simple comparison you can do on any project you have access to. Keep everything else the same…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Google Play App Icon Guidelines: Specs, Adaptive Icons, and Common Rejections",
+          "lien": "https://dev.to/playconsolestore1/google-play-app-icon-guidelines-specs-adaptive-icons-and-common-rejections-5cl4",
+          "date": "2026-12-07",
+          "resume": "Your app icon is the smallest asset you'll design and the hardest-working one. It shows up in search results, on home screens, in share sheets, in notifications, and in the Play Store listing — often at 48 pixels wide, next to ten competitors, fighting for a…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Two Reliable Patterns for Windows Desktop Automation: Reuse and Wait for UI State",
+          "lien": "https://dev.to/macro8n/two-reliable-patterns-for-windows-desktop-automation-reuse-and-wait-for-ui-state-2h5o",
+          "date": "2026-12-07",
+          "resume": "Disclosure: I build Macro8n. This launch article shows two short product demos and explains where a visual desktop workflow can help—and where it still needs testing. Windows automation often starts with a small, repeatable task: enter the same values, move…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "A stdout/stderr capture check for non-interactive AI runs",
+          "lien": "https://dev.to/codepy_1473/a-stdoutstderr-capture-check-for-non-interactive-ai-runs-18f3",
+          "date": "2026-12-07",
+          "resume": "A non-interactive AI coding run often feeds two consumers at once: a clean final answer for an artifact and a progress trail for the job log. The Codex CLI documentation gives a concrete default to build around: 'In the default output mode, codex exec writes…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "titre": "Spring & React",
+      "pourquoi": "Les frameworks de TensionWatch (Java / React).",
+      "articles": []
+    },
+    {
+      "id": "rgpd",
+      "titre": "RGPD & sécurité",
+      "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
+      "articles": [
+        {
+          "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+          "date": "2026-12-07",
+          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de…",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+          "date": "2026-12-07",
+          "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à…",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+          "date": "2026-12-04",
+          "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+          "date": "2026-12-03",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique…",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+          "date": "2026-12-03",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "greenit",
+      "titre": "Green IT",
+      "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
+      "articles": []
+    }
+  ],
+  "erreurs": [
+    "Selenium blog : HTTP Error 404: Not Found"
+  ]
+}
