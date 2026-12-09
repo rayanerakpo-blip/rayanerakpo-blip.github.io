@@ -10,7 +10,7 @@
   <meta property="og:description" content="Parcours année par année, quatre projets, une mission d'alternance, un tableau de synthèse et une veille cloud / IA.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2304060f'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-size='46' font-weight='700' fill='%23ff5b60' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
   <link rel="stylesheet" href="assets/css/consent.css?v=2">
 </head>
 <body>
@@ -331,9 +331,30 @@
                 <div class="project__actions"><a href="https://mifarma.wuaze.com/fairrepair/" target="_blank" rel="noopener">Voir la démo ↗</a></div>
                 <details class="case"><summary>Fiche projet R05</summary>
                   <p><strong>Contexte et besoin :</strong> Projet BTS SLAM : mettre en relation cyclistes et réparateurs, avec réservation, avis et modération.</p>
-                  <p><strong>Ce que j'ai fait :</strong></p><ul class="case-list"><li>J&#x27;ai développé les espaces client, réparateur et administrateur.</li><li>J&#x27;ai mis en place la sécurité : mots de passe hachés, requêtes préparées, CSRF, verrouillage après 5 échecs, journal des connexions.</li></ul>
+                  <p><strong>Ce que j'ai fait :</strong></p><ul class="case-list"><li>J&#x27;ai développé les espaces client, réparateur et administrateur.</li><li>J&#x27;ai mis en place la sécurité : mots de passe hachés, requêtes préparées, verrouillage des connexions contre la force brute (15 min après 5 échecs, 30 min à la 4<sup>e</sup> saisie identique du même mauvais mot de passe), journal des connexions.</li></ul>
                   <p><strong>Preuves :</strong></p><ul class="case-list"><li><strong>C1</strong> · Captures de l&#x27;espace admin et du journal.</li><li><strong>C3</strong> · Pages cgu.php et confidentialite.php.</li><li><strong>C5</strong> · Démo en ligne, jeu de données de démonstration, support de soutenance.</li></ul>
-                  <p><strong>Limites et recul :</strong> Le paiement est simulé. Le référencement du site n&#x27;a pas été mesuré.</p>
+                  <p><strong>Limites et recul :</strong> Le paiement est simulé. Le référencement du site n&#x27;a pas été mesuré. Les formulaires n&#x27;ont pas encore de jeton CSRF : c&#x27;est une amélioration à faire.</p>
+                </details>
+                <details class="case case--zoom"><summary>Approfondissement : le verrouillage de connexion</summary>
+                  <p><strong>Le problème :</strong> sans limite, un programme peut essayer des milliers de mots de passe sur un compte (attaque par force brute). Le but : la bloquer, tout en laissant l&#x27;administrateur débloquer un vrai client.</p>
+                  <p><strong>Ce que voit l&#x27;utilisateur :</strong></p><ul class="case-list"><li>À chaque erreur, un message indique la tentative (« 1 sur 5 ») et le nombre d&#x27;essais restants.</li><li>À la 5<sup>e</sup> erreur, le compte est verrouillé <strong>15 minutes</strong>, même si le bon mot de passe est ensuite saisi. Le message affiche les minutes restantes.</li><li>Si le même mauvais mot de passe est retapé d&#x27;affilée, le blocage passe à <strong>30 minutes</strong> dès la 4<sup>e</sup> saisie identique.</li><li>Côté admin : la page « Verrouillages de connexion » liste les comptes bloqués et permet de les débloquer. Le journal des connexions montre qui s&#x27;est connecté, quand et depuis quelle IP.</li></ul>
+                  <p><strong>Comment ça marche dans le code (login.php) :</strong></p>
+                  <ul class="case-list"><li>Tout est vérifié <strong>côté serveur</strong>, en PHP : ce qui est dans le navigateur peut être contourné.</li><li>Les seuils sont des constantes, faciles à régler.</li></ul>
+                  <pre class="case-code"><code>define(&#x27;MAX_TENTATIVES&#x27;, 5);      // échecs avant verrouillage
+define(&#x27;DUREE_VERROUILLAGE&#x27;, 15); // minutes
+define(&#x27;SEUIL_MEME_MDP&#x27;, 3);      // répétitions du même mauvais mot de passe
+define(&#x27;DUREE_MEME_MDP&#x27;, 30);     // minutes</code></pre>
+                  <ul class="case-list"><li>Une table <code>tentatives_connexion</code> garde une ligne par couple e-mail + adresse IP : nombre d&#x27;échecs et heure de fin du blocage.</li><li>À chaque connexion, on vérifie d&#x27;abord si le compte est bloqué, <strong>avant</strong> même de tester le mot de passe.</li></ul>
+                  <pre class="case-code"><code>if ($nbTentatives &gt;= MAX_TENTATIVES) {
+    $verrouilleJusqua = date(&#x27;Y-m-d H:i:s&#x27;, time() + DUREE_VERROUILLAGE * 60);
+} elseif ($memeMdp &gt;= SEUIL_MEME_MDP) {
+    $verrouilleJusqua = date(&#x27;Y-m-d H:i:s&#x27;, time() + DUREE_MEME_MDP * 60);
+}</code></pre>
+                  <ul class="case-list"><li>Le mauvais mot de passe n&#x27;est jamais gardé en clair : seulement son empreinte (<code>password_hash</code>), comparée avec <code>password_verify</code>.</li><li>L&#x27;enregistrement se fait en une seule requête préparée <code>INSERT … ON DUPLICATE KEY UPDATE</code>, grâce à une clé unique sur e-mail + IP.</li><li>Si la connexion réussit, la ligne est supprimée et le compteur repart à zéro.</li></ul>
+                  <p><strong>Pourquoi ces choix :</strong> une table en base plutôt que la session, car un pirate peut supprimer son cookie de session. Le comptage par e-mail et par IP évite de bloquer tout un réseau. Le message reste « e-mail ou mot de passe incorrect », sans dire lequel est faux. Un e-mail inconnu est compté aussi, pour ne pas révéler quels comptes existent.</p>
+                  <p><strong>Tests :</strong> à la main, sur un compte de démonstration : 5 erreurs, vérification du message et du blocage, essai du bon mot de passe pendant le blocage, puis déblocage par l&#x27;admin. Pas de tests automatisés sur ce projet.</p>
+                  <p><strong>Limites :</strong> le compteur est lié à l&#x27;IP, donc un pirate qui change d&#x27;IP repart de zéro (amélioration : un second compteur par e-mail seul). Pas encore de jeton CSRF sur le formulaire de connexion ni sur le bouton « Déverrouiller ».</p>
+                  <p><strong>Compétences :</strong> C1 (habilitations, sécurité des accès) et C5 (service testé et mis en ligne).</p>
                 </details>
               </div>
             </article>
