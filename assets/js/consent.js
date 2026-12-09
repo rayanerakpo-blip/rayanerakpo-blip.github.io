@@ -10,6 +10,8 @@
 (() => {
   "use strict";
   const KEY = "rakpo-consent";
+  const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || location.href;
+  const LEGAL_URL = new URL("../../mentions-legales.html#cookies", SCRIPT_SRC).href;
   const VERSION = 1;
   const MAX_AGE = 1000 * 60 * 60 * 24 * 182; // 6 mois
   const CATEGORIES = [
@@ -55,7 +57,7 @@
     banner.innerHTML = `
       <h2 id="consent-title" class="consent__title">Cookies et traceurs</h2>
       <p id="consent-desc" class="consent__text">Ce site ne dépose aucun cookie publicitaire et n'utilise aujourd'hui aucun outil de mesure d'audience.
-      Seul votre choix est gardé dans votre navigateur, pendant 6 mois. <a href="mentions-legales.html#cookies">En savoir plus</a></p>
+      Seul votre choix est gardé dans votre navigateur, pendant 6 mois. <a href="${LEGAL_URL}">En savoir plus</a></p>
       <form class="consent__panel" hidden>
         <fieldset>
           <legend class="sr-only">Choix par catégorie</legend>

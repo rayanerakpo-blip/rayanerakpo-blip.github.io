@@ -167,7 +167,7 @@ GABARIT = """<!DOCTYPE html>
 <title>Veille technologique — Rayane AKPO</title>
 <meta name="description" content="Recueil automatique hebdomadaire : tests automatisés, Spring/React, RGPD, Green IT.">
 <style>
-:root{{--bg:#04060f;--panel:#0a1024;--red:#c81e22;--text:#f5f7ff;--soft:#c3cbe4;--muted:#94a0c0;--line:rgba(255,255,255,.12);--link:#9fc0ff;--gold:#e9c46a}}
+:root{{--bg:#04060f;--panel:#0a1024;--red:#c81e22;--text:#f5f7ff;--soft:#c3cbe4;--muted:#94a0c0;--line:rgba(255,255,255,.12);--link:#9fc0ff;--gold:#e9c46a;--panel-2:#0d1633;--red-bright:#ff5b60;--line-strong:rgba(255,255,255,.28);--radius:6px;--shadow:0 24px 60px rgba(0,0,0,.45);}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,Arial,sans-serif}}
 main{{max-width:900px;margin:0 auto;padding:40px 20px 80px}}a{{color:var(--link)}}
 .eyebrow{{color:var(--red);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin:0}}
@@ -179,13 +179,20 @@ ul{{list-style:none;padding:0;margin:0 0 14px}}li{{border-top:1px solid var(--li
 .meta{{display:block;color:var(--muted);font-size:.85rem}}li p{{margin:4px 0 0;color:var(--soft);font-size:.93rem}}
 .avis{{border-left:3px solid var(--red);padding-left:10px}}
 .methode{{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:30px;padding-top:14px}}
-</style></head><body><main>
+.sr-only{{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}}
+.pied{{color:var(--muted);font-size:.85rem;margin-top:24px;display:flex;gap:16px;flex-wrap:wrap}}
+</style>
+<link rel="stylesheet" href="../assets/css/consent.css">
+</head><body><main>
 <p class="eyebrow">C6 — Organiser son développement professionnel</p>
 <h1>Veille technologique</h1>
 <p class="lead">Recueil automatique chaque lundi depuis des flux RSS officiels. J'ajoute ensuite mon analyse et un niveau de confiance. Dernière mise à jour : {maj} · {nb} semaine(s). <a href="../#veille">← Retour au portfolio</a></p>
 {contenu}
 <p class="methode">Méthode : un script Python (bibliothèque standard) lit les flux, garde les 7 derniers jours, filtre par mots-clés, retire les doublons et date chaque article. GitHub Actions le lance chaque lundi à 7 h et publie cette page. Sources : dépôts GitHub de Playwright et Cypress, blog Selenium, Spring, React, CNIL, CERT-FR, GreenIT.fr.</p>
-</main></body></html>
+<p class="pied"><a href="../mentions-legales.html">Mentions légales et confidentialité</a><button type="button" class="link-btn" data-consent-open>Gérer les cookies</button></p>
+</main>
+<script src="../assets/js/consent.js"></script>
+</body></html>
 """
 
 if __name__ == "__main__":
