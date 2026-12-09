@@ -2,7 +2,7 @@
    Consentement cookies et traceurs (lignes directrices CNIL)
    - Rien n'est déposé ni chargé avant le choix.
    - « Tout accepter », « Tout refuser » et « Personnaliser » ont le même poids.
-   - Le choix est mémorisé 6 mois, puis redemandé.
+   - Le choix n'est gardé que pour la visite en cours (sessionStorage) : il est redemandé à chaque nouvelle visite.
    - Modifiable à tout moment via un bouton [data-consent-open].
    - Un script optionnel s'écrit <script type="text/plain" data-consent="audience">
      et n'est activé qu'après accord pour sa catégorie.
@@ -13,7 +13,7 @@
   const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || location.href;
   const LEGAL_URL = new URL("../../mentions-legales.html#cookies", SCRIPT_SRC).href;
   const VERSION = 1;
-  const MAX_AGE = 1000 * 60 * 60 * 24 * 182; // 6 mois
+  try { localStorage.removeItem(KEY); } catch (e) { /* ancien stockage 6 mois, effacé */ }
   const CATEGORIES = [
     {
       id: "audience",
@@ -24,14 +24,14 @@
 
   const read = () => {
     try {
-      const c = JSON.parse(localStorage.getItem(KEY) || "null");
-      if (!c || c.v !== VERSION || Date.now() - c.date > MAX_AGE) return null;
+      const c = JSON.parse(sessionStorage.getItem(KEY) || "null");
+      if (!c || c.v !== VERSION) return null;
       return c;
     } catch (e) { return null; }
   };
   const save = (choices) => {
     const c = { v: VERSION, date: Date.now(), choices };
-    try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) { /* navigation privée : choix valable pour la page */ }
+    try { sessionStorage.setItem(KEY, JSON.stringify(c)); } catch (e) { /* navigation privée : choix valable pour la page */ }
     return c;
   };
   const all = (value) => Object.fromEntries(CATEGORIES.map((cat) => [cat.id, value]));
@@ -57,7 +57,7 @@
     banner.innerHTML = `
       <h2 id="consent-title" class="consent__title">Cookies et traceurs</h2>
       <p id="consent-desc" class="consent__text">Ce site ne dépose aucun cookie publicitaire et n'utilise aujourd'hui aucun outil de mesure d'audience.
-      Seul votre choix est gardé dans votre navigateur, pendant 6 mois. <a href="${LEGAL_URL}">En savoir plus</a></p>
+      Seul votre choix est gardé dans votre navigateur, le temps de cette visite. <a href="${LEGAL_URL}">En savoir plus</a></p>
       <form class="consent__panel" hidden>
         <fieldset>
           <legend class="sr-only">Choix par catégorie</legend>
