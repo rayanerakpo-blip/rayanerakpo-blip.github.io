@@ -182,7 +182,7 @@ ul{{list-style:none;padding:0;margin:0 0 14px}}li{{border-top:1px solid var(--li
 .sr-only{{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}}
 .pied{{color:var(--muted);font-size:.85rem;margin-top:24px;display:flex;gap:16px;flex-wrap:wrap}}
 </style>
-<link rel="stylesheet" href="../assets/css/consent.css">
+<link rel="stylesheet" href="../assets/css/consent.css?v=2">
 </head><body><main>
 <p class="eyebrow">C6 — Organiser son développement professionnel</p>
 <h1>Veille technologique</h1>
@@ -191,7 +191,7 @@ ul{{list-style:none;padding:0;margin:0 0 14px}}li{{border-top:1px solid var(--li
 <p class="methode">Méthode : un script Python (bibliothèque standard) lit les flux, garde les 7 derniers jours, filtre par mots-clés, retire les doublons et date chaque article. GitHub Actions le lance chaque lundi à 7 h et publie cette page. Sources : dépôts GitHub de Playwright et Cypress, blog Selenium, Spring, React, CNIL, CERT-FR, GreenIT.fr.</p>
 <p class="pied"><a href="../mentions-legales.html">Mentions légales et confidentialité</a><button type="button" class="link-btn" data-consent-open>Gérer les cookies</button></p>
 </main>
-<script src="../assets/js/consent.js"></script>
+<script src="../assets/js/consent.js?v=2"></script>
 </body></html>
 """
 
