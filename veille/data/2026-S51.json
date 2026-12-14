@@ -1,0 +1,154 @@
+{
+  "semaine": "2026-S51",
+  "genere_le": "2026-12-14T23:55+00:00",
+  "mode": "automatique",
+  "themes": [
+    {
+      "id": "tests",
+      "titre": "Tests automatisés",
+      "pourquoi": "Cœur de mon alternance à l'IGR (R11 : automatisation de la recette).",
+      "articles": [
+        {
+          "titre": "How to Test Whether OCR Treats Letterhead as a Document Title",
+          "lien": "https://dev.to/archivelyteam/how-to-test-whether-ocr-treats-letterhead-as-a-document-title-1mia",
+          "date": "2026-12-14",
+          "resume": "To test whether a document-title workflow mistakes letterhead for a title, compare the scanned page, the OCR text, and the title field produced downstream. Use a controlled example where the institution name and the letter's subject are visibly different.…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Testing Code That Uses Official Exchange Rates: Fixtures, Frozen Time and Property Tests",
+          "lien": "https://dev.to/declan_fintech/testing-code-that-uses-official-exchange-rates-fixtures-frozen-time-and-property-tests-2ci7",
+          "date": "2026-12-14",
+          "resume": "Code that touches exchange rates is hard to test for two reasons. The input changes every business day, and the bugs hide in edge cases: a Sunday invoice, a weekly source, a half-cent rounding boundary, a pair the bank never printed. Mocking a rate of 1.1 in…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Passing tests is good. Knowing what they missed is better. No test suite can anticipate every possible situation. As software grows, developers need to think beyond whether their code works — and…",
+          "lien": "https://dev.to/azaline/passing-tests-is-good-knowing-what-they-missed-is-better-no-test-suite-can-anticipate-every-529e",
+          "date": "2026-12-14",
+          "resume": "",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Finding Jira stories with no acceptance criteria: JQL that holds up",
+          "lien": "https://dev.to/camdenhuffman/finding-jira-stories-with-no-acceptance-criteria-jql-that-holds-up-13ie",
+          "date": "2026-12-14",
+          "resume": "The cheapest readiness check in Jira is a query you run before sprint planning: upcoming stories that have no acceptance criteria at all. It sounds trivial, but it breaks in a few predictable ways. Here's the version that holds up, for wherever your criteria…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "What does a matching checksum prove about a NULLADIT release?",
+          "lien": "https://dev.to/apesoft/what-does-a-matching-checksum-prove-about-a-nulladit-release-1jm5",
+          "date": "2026-12-14",
+          "resume": "Imagine you maintain a browser messenger. A tester sends you a screenshot saying “Live staging matches” and asks whether you can close a bug about a message that never arrived. Before closing it, you need to know what had to happen for that line to appear.…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "5 escenarios que reviso antes que el flujo feliz (y que evitan los defectos más caros)",
+          "lien": "https://dev.to/yudelyqa/5-escenarios-que-reviso-antes-que-el-flujo-feliz-y-que-evitan-los-defectos-mas-caros-11b8",
+          "date": "2026-12-14",
+          "resume": "Un error común al escribir casos de prueba: probar solo el flujo feliz. El usuario ingresa datos válidos, hace clic en confirmar, todo sale bien, caso aprobado. El problema es que los defectos que cuestan dinero casi nunca viven en ese camino bonito. Viven…",
+          "source": "DEV.to #testing",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "titre": "Spring & React",
+      "pourquoi": "Les frameworks de TensionWatch (Java / React).",
+      "articles": [
+        {
+          "titre": "Spring Tools 5.5.0 released",
+          "lien": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+          "date": "2026-12-09",
+          "resume": "",
+          "source": "Spring blog",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "rgpd",
+      "titre": "RGPD & sécurité",
+      "pourquoi": "Données de santé à l'IGR : la conformité n'est pas optionnelle.",
+      "articles": [
+        {
+          "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+          "date": "2026-12-14",
+          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse…",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+          "lien": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+          "date": "2026-12-11",
+          "resume": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous…",
+          "source": "CNIL",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+          "date": "2026-12-11",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+          "date": "2026-12-11",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+          "date": "2026-12-11",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+          "date": "2026-12-11",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+          "source": "CERT-FR (ANSSI)",
+          "avis": "",
+          "confiance": ""
+        }
+      ]
+    },
+    {
+      "id": "greenit",
+      "titre": "Green IT",
+      "pourquoi": "Sobriété numérique : un critère de qualité, comme la performance.",
+      "articles": []
+    }
+  ],
+  "erreurs": [
+    "Selenium blog : HTTP Error 404: Not Found"
+  ]
+}
